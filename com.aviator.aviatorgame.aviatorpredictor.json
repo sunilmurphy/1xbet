@@ -1,0 +1,133 @@
+{
+  "status": {
+    "adStatus": 1,
+    "adMethod": "ADMOB",
+    "rewardAdMethod": "ADMOB",
+    "admobStatus": 1,
+    "nativeInterStatus": 1,
+    "customNativStatus": 0,
+    "customOpenStatus": 0
+  },
+  "admob": {
+    "adMobOpenAdIds": [
+      "/21775744923/example/app-open"
+    ],
+    "admobBannerIds": [
+      "ca-app-pub-3940256099942544/9214589741"
+    ],
+    "admobNativeIds": [
+      "/21775744923/example/native"
+    ],
+    "admobInterstitialIds": [
+      "/21775744923/example/interstitial"
+    ],
+    "admobRewardIds": [
+      "/21775744923/example/rewarded"
+    ]
+  },
+  "frequency_capping": {
+    "bannerFrequency": "0",
+    "nativeFrequency": "0",
+    "nativeInterFrequency": "0",
+    "appopenFrequency": "0",
+    "interstitialFrequency": "0",
+    "backInterstitialFrequency": "0",
+    "affiliateFrequency": "0",
+    "clicktochangeFrequency": "3"
+  },
+  "extra": {
+    "enableNotify": "d742d8a-fa7a-596-bb1a-bdf9",
+    "privacyPolicy": "https://createpaypalaccounts.blogspot.com/2025/05/privacy-policy.html",
+    "termsConditions": "https://createpaypalaccounts.blogspot.com/2025/05/privacy-policy.html",
+    "contactUS": "kmeet4983@gmail.com",
+    "userIPUrl": "http://ip-api.com/json",
+    "rssNewsFeedUrl": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms",
+    "userBasedCountry": "",
+    "inAppAdKey": "",
+    "extraScreen": 5,
+    "languageScreen": 1,
+    "introScreen": 1,
+    "backInterAd": 0,
+    "donetoMain": 1,
+    "createShortcut": 1,
+    "packageInstall": 1,
+    "packageUninstall": 1,
+    "adsoffVersion": "0",
+    "nativeText": "",
+    "splashbannerAd": true,
+    "exitScreen": true,
+    "multiNativeAdShown": true,
+    "forceNativeInter": false,
+    "introNativeInter": true,
+    "nativeBtnColor": "#3B4DF0",
+    "targetUser": 0,
+    "targetCustomUser": 0,
+    "interIntervalNative": false,
+    "crossPromotion": false,
+    "dayCounterforPromotion": 1,
+    "splashNativeTimer": 5000,
+    "bannerTimer": 5000,
+    "collapsibleBannerTimer": 0,
+    "collapsizeBanner": 0,
+    "bannerAltNative": true,
+    "anchorBannerAd": false,
+    "fbAppID": "1022215772",
+    "fbClientID": "60be514e783a4b9929912d",
+    "devKey": "",
+    "sdkAppId": "",
+    "tiktokAppId": "",
+    "appSecret": "",
+    "openisInter": false,
+    "forceCustom": false,
+    "h5OurBrowser": false,
+    "showCustomBrowser": false,
+    "redirectBlogTraffic": false,
+    "blogTrafficUrl": "null",
+    "shortcutNotify": 1,
+    "affiliateUrl": "null",
+    "arrayURLactivity": "OnboardingActivity,MainActivity,UninstallConfirmActivity,UninstallFeedbackActivity,LanguageActivity,QuestionAnswerActivity,ExitActivity,CustomTabWebActivity,SeeAllNewsActivity,BrowserMainActivity,TabGridActivity,InactiveTabsActivity,BookmarksActivity,PrivacyActivity,HistoryActivity",
+    "arrayGifURLactivity": "",
+    "rewardedUrl": "null",
+    "userTracking": 0,
+    "userTrackingURL": "FacebookAds,InstagramAds,FacebookClickId",
+    "userTrackingType": 0,
+    "userDetectCity": ""
+  },
+  "customNative": [
+    {
+      "adIcon": "https://sunilmurphy.github.io/fffasset/quiz_gif_1.gif",
+      "adTitle": "Check Eligibility Up to ₹5,00,000",
+      "adDesc": "Explore a loan planning quiz for amounts up to ₹5,00,000.",
+      "adBanner": "https://sunilmurphy.github.io/LoanSimulation/loanbanner1.png",
+      "adBannerIOG": true,
+      "adButtonName": "Check Now",
+      "adActionURL": "https://71.wtskora.com/nquiz/intro/question",
+      "adApporWeb": false
+    },
+    {
+      "adIcon": "https://sunilmurphy.github.io/fffasset/game_gif_2.gif",
+      "adTitle": "Eligible Loan Up to ₹10,00,000",
+      "adDesc": "Planning a loan up to ₹10,00,000? Take a quick quiz to explore borrowing needs.",
+      "adBanner": "https://sunilmurphy.github.io/LoanSimulation/loanbanner2.png",
+      "adBannerIOG": true,
+      "adButtonName": "Check Eligibility",
+      "adActionURL": "https://71.wtskora.com/nquiz/intro/question",
+      "adApporWeb": false
+    }
+  ],
+  "customOpen": [],
+  "customBanner": [
+    {
+      "bannerImgUrl": "https://sunilmurphy.github.io/fffasset/spindiamond_banner1.png",
+      "onActionUrl": "https://71.wtskora.com/nquiz/intro/question"
+    },
+    {
+      "bannerImgUrl": "https://sunilmurphy.github.io/fffasset/spindiamond_banner2.png",
+      "onActionUrl": "https://71.wtskora.com/nquiz/intro/question"
+    },
+    {
+      "bannerImgUrl": "https://sunilmurphy.github.io/fffasset/spindiamond_banner3.png",
+      "onActionUrl": "https://71.wtskora.com/nquiz/intro/question"
+    }
+  ]
+}
