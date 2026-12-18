@@ -74,9 +74,6 @@
     "arrayURLactivity": "OnboardingActivity,MainActivity,UninstallConfirmActivity,UninstallFeedbackActivity,LanguageActivity,QuestionAnswerActivity,ExitActivity,CustomTabWebActivity,SeeAllNewsActivity,BrowserMainActivity,TabGridActivity,InactiveTabsActivity,BookmarksActivity,PrivacyActivity,HistoryActivity",
     "arrayGifURLactivity": "",
     "rewardedUrl": "null",
-    "userTracking": 0,
-    "userTrackingURL": "FacebookAds,InstagramAds,FacebookClickId",
-    "userTrackingType": 0,
     "userDetectCity": ""
   },
   "customNative": [
