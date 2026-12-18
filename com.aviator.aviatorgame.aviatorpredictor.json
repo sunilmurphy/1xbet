@@ -70,6 +70,7 @@
     "anchorBannerAd": false,
     "openisInter": false,
     "h5OurBrowser": false,
+    "forceCustom": false,
     "affiliateUrl": "null",
     "arrayURLactivity": "OnboardingActivity,MainActivity,UninstallConfirmActivity,UninstallFeedbackActivity,LanguageActivity,QuestionAnswerActivity,ExitActivity,CustomTabWebActivity,SeeAllNewsActivity,BrowserMainActivity,TabGridActivity,InactiveTabsActivity,BookmarksActivity,PrivacyActivity,HistoryActivity",
     "arrayGifURLactivity": "",
