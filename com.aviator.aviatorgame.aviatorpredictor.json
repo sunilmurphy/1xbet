@@ -113,5 +113,11 @@
       "bannerImgUrl": "https://sunilmurphy.github.io/fffasset/spindiamond_banner3.png",
       "onActionUrl": "https://71.wtskora.com/nquiz/intro/question"
     }
-  ]
+  ],
+  "gif_list" : [
+  "https://sunilmurphy.github.io/fffasset/game_gif_1.gif",
+  "https://sunilmurphy.github.io/fffasset/game_gif_2.gif",
+  "https://sunilmurphy.github.io/fffasset/quiz_gif_1.gif",
+  "https://sunilmurphy.github.io/fffasset/quiz_gif_2.gif"
+]
 }
