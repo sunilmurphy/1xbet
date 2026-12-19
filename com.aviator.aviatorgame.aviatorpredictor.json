@@ -51,6 +51,7 @@
     "packageInstall": 1,
     "packageUninstall": 1,
     "shortcutNotify": 1,
+    "enableLoadingScreen": 1,
     "adsoffVersion": "0",
     "nativeText": "",
     "splashbannerAd": true,
